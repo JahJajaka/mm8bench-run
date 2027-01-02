@@ -1,2 +1,3 @@
 # mm8bench-run
-Encrypted packages of our own mm8bench games
+
+Encrypted packages of [mm8bench](https://github.com/JahJajaka/mm8bench) games, submitted by JahJajaka.
